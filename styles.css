@@ -7,13 +7,13 @@ body {
     line-height: 1.5;
 }
 
-.banner {
+/* .banner {
     background-color: #c0392b;
     color: white;
     text-align: center;
     padding: 8px;
     font-weight: bold;
-}
+} */
 
 header {
     background-color: #8b4513;
@@ -36,11 +36,13 @@ nav {
     width: 100%;
     z-index: 1000;
     background-color: #8b4513;
-    padding: 15px;
+    padding: 8px;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
     color: white;
+    background-color: transparent;
+
 }
 
 nav a {
@@ -48,6 +50,14 @@ nav a {
     text-decoration: none;
     margin: 0 10px;
     font-size: 18px;
+    font-weight: bold;
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.8;
+    font-weight: 500;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.8);
+    max-width: 850px;
+
 }
 
 .preorder-button {
@@ -162,4 +172,65 @@ footer {
 
 footer a {
     color: #ffcc00;
+}
+
+
+.gallery-box.fresh-bread {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("freshbread.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+.gallery-box.pastries {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("pastries.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+.gallery-box.donuts {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("donuts.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+.gallery-box.custom-cakes {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("custom-cakes.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+.gallery-box.muffins {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("muffins.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+.gallery-box.cinnamon {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("cinnamon.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.9);
 }
